@@ -1,0 +1,14 @@
+.DS_Store
+dist/
+watch-app.zip
+
+android-app/.gradle/
+android-app/.kotlin/
+android-app/.idea/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.iml
+
+watch-app/build/
+watch-app/.lock-waf*

@@ -1,0 +1,35 @@
+{
+  "name": "pebble-android-tv-remote",
+  "author": "sc8696",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "TV Remote",
+    "uuid": "6e4dfb87-7da8-4c4e-b197-47c22b744dae",
+    "sdkVersion": "3",
+    "targetPlatforms": ["emery"],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": ["cmd", "tv", "count", "names", "status"],
+    "companionApp": {
+      "android": {
+        "url": "https://github.com/sc8696/pebble-android-tv-remote/releases/latest",
+        "apps": [{ "package": "com.pebbletvremote" }]
+      }
+    },
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true,
+          "targetPlatforms": null
+        }
+      ]
+    }
+  }
+}
